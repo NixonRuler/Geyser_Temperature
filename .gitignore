@@ -1,0 +1,42 @@
+# Secrets - IMPORTANT
+# Keep your credentials safe!
+secrets.h
+
+# Build artifacts
+*.build/
+build/
+*.out/
+*.elf
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Arduino
+*.d
+*.eep
+*.elf
+*.hex
+*.lss
+*.map
+*.sym
+core/
+libraries/
+preferences.txt
+
+# OS
+.DS_Store
+Thumbs.db
+.AI.md
+
+# PlatformIO
+.pio/
+.vscode/.browse.c_cpp_db*
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+
+# Backup files
+*~
+*.bak
+*.swp
